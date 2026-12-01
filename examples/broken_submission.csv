@@ -1,0 +1,9 @@
+image_id,label,confidence
+img_001,cat,0.91
+img_002,dog,0.77
+img_003,Dog,1.4
+img_004,cat,
+img_005,bird,0.62
+img_005,cat,0.58
+img_007,dog,0.83
+img_009,cat,0.49
